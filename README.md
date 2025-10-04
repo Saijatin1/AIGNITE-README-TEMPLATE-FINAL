@@ -2,7 +2,6 @@
 <div align="center">
   <h1> AIGNITE 2K25</h1>
   <p><strong>Powered by MLSC</strong></p>
-  <img src="assets/image.png" alt="MLSC Logo" width="150" />
 </div>
 
 ---
@@ -75,5 +74,4 @@
 
 <p align="center">
   <b>Hackathon:</b> AIGNITE 2K25 | Organized by MLSC<br/>
-
 </p>
