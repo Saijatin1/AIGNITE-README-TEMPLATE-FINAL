@@ -85,8 +85,10 @@ Advanced search and analytics dashboards.
 
 ## 🖼️ Assets / Screenshots
 <p align="center">
-  <img src="assets/project_logo.png" alt="Application Screenshot" width="220" /><br/>
-  <img src="assets/screenshot1.png" alt="Application Screenshot" width="600" />
+  <img src="<img width="1488" height="857" alt="Screenshot 2025-10-08 231854" src="https://github.com/user-attachments/assets/e46b9d37-91cd-4c32-9a7c-7cdcca525d61" />
+" alt="Application Screenshot" width="220" /><br/>
+  <img src="<img width="1488" height="857" alt="Screenshot 2025-10-08 231854" src="https://github.com/user-attachments/assets/977d5491-2242-4ed6-80eb-e14d62accb4e" />
+" alt="Application Screenshot" width="600" />
 </p>
 
 ---
