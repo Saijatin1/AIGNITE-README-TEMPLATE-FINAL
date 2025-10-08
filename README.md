@@ -1,4 +1,4 @@
-<!-- AIGNITE Banner (centered) -->
+<img width="7649" height="244" alt="image" src="https://github.com/user-attachments/assets/5fb34c46-4689-4230-ace6-4b9a9d7f0f47" /><!-- AIGNITE Banner (centered) -->
 <div align="center">
   <h1> AIGNITE 2K25</h1>
   <p><strong>Powered by MLSC</strong></p>
@@ -7,26 +7,45 @@
 ---
 
 <p align="center">
-  <strong>🚀 Project Title</strong><br/>
-  <em>A short tagline or description of your project</em>
+  <strong>🚀 Campus Connect</strong><br/>
+  <em>where students,clubs and events meet</em>
 </p>
 
 ---
 
 ## 📖 Project Description
-✨ **Problem Statement:** What problem are you solving?  
-💡 **Proposed Solution:** How does your project solve it?  
-🎯 **Target Users / Use Cases:** Who benefits from your solution?  
+✨ **Problem Statement:** How might we create one easy-to-use platform where students and faculty can find all clubs, events, and members in one place — reducing confusion, increasing participation, and making management more transparent?
+
+💡 **Proposed Solution:** Campus Connect offers a centralized club directory with profiles, activities, and leaders, helping students and faculty discover communities efficiently. Its interactive event calendar allows students to register, receive reminders, and enables faculty to manage schedules transparently. Member management simplifies enrollment, shows active participants, and streamlines approvals, ensuring smooth coordination between students, club leads, and administrators. Additionally, personalized dashboards display relevant clubs and events, while analytics help faculty monitor participation and improve campus workflows.
+🎯 **Target Users / Use Cases:** STUDENTS , CLUB LEADS ..........etc 
 
 ---
 
 ## 🔬 Methodology
-1. **Research & Ideation** – Understand problem & brainstorm.  
-2. **Design** – Wireframes, UI/UX, system architecture.  
-3. **Develop** – Implement core features.  
-4. **Test** – Unit/integration tests + user feedback.  
-5. **Deploy** – Host demo, collect metrics.  
-6. **Future Scope** – Next features and improvements.
+1. **Research & Ideation** – Identified common pain points: scattered club announcements, event info lost in WhatsApp/posters, difficulty discovering clubs. Brainstormed solutions to centralize clubs, events, and student engagement.
+  
+2. **Design** –Created wireframes for the platform: Home, Clubs, Club Profile, Events, Dashboard. Planned UI/UX for intuitive navigation and easy access to club info. Defined system architecture: React frontend + Firebase Firestore + Firebase Auth + Hosting.
+  
+3. **Develop** – Implemented core features:
+
+Club directory & profiles
+
+Event creation, registration, and approval
+
+Membership management
+
+Admin tools for oversight
+
+WhatsApp/Discord links for club communities
+
+Integrated Firebase Firestore for database and real-time updates.
+
+4. **Test** – Checked functionality for all user roles: Student, Club Lead, Admin. Fixed bugs and ensured smooth workflow.
+
+5. **Deploy** – Hosted the app using lovable.. 
+6. **Future Scope** –Add notifications for events.
+Event feedback system.
+Advanced search and analytics dashboards.
 
 ---
 
@@ -35,10 +54,10 @@
 
 | Name | Role | Email |
 |---|---:|---|
-| Member 1 Name| Team Lead | member1@example.com |
-| Member 2 Name| Team Member| member2@example.com |
-| Member 3 Name| Team Member | member3@example.com |(Optional)
-| Member 4 Name| Team Member | member4@example.com |(Optional)
+| KATTA SRINITH REDDY| Team Lead | reddysrinith9@gmail.com |
+| MK SUSREEJA | Team Member| mksusreeja2000@gmail.com |
+| S HARSHINI| Team Member | harshinisirigari@gmail.com |(Optional)
+| SUHREETH| Team Member | suhreethbharadwaj@gmail.com |(Optional)
 
 ---
 
@@ -53,7 +72,7 @@
 ---
 
 ## 🌐 Deployment
-🔗 [Live Demo Link](#)
+🔗 https://lovable.dev/projects/8866f2cd-2dad-467a-a0f2-2e5fc2e4851f
 
 ---
 
