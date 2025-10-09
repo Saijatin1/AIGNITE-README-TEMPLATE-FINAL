@@ -77,18 +77,30 @@ https://drive.google.com/file/d/18Y_J8W2WWaQQ9n1LtA5aIKQm35yBALpi/view?usp=drive
 ---
 
 ## 📚 References
-- Resource 1  
-- Resource 2  
-- Resource 3
 
+- *Lovable AI* – Used for designing and generating our web prototype efficiently.  
+  [https://lovable.dev](https://lovable.dev)
+
+- *Firebase* – Used for backend services including authentication, data storage, and hosting.  
+  [https://firebase.google.com/](https://firebase.google.com/)
+
+- *Google Fonts & Material Icons* – Used to maintain a clean and consistent user interface.  
+  [https://fonts.google.com/](https://fonts.google.com/)  
+  [https://fonts.google.com/icons](https://fonts.google.com/icons)
+
+- *OBS Studio* – Used to record our project demonstration video.  
+  [https://obsproject.com](https://obsproject.com)
+
+- *ChatGPT (OpenAI)* – Assisted in refining documentation, pitch script, and project structure.  
+  [https://chat.openai.com](https://chat.openai.com)
 ---
 
 ## 🖼️ Assets / Screenshots
 <p align="center">
-  <img src="<img width="1488" height="857" alt="Screenshot 2025-10-08 231854" src="https://github.com/user-attachments/assets/e46b9d37-91cd-4c32-9a7c-7cdcca525d61" />
-" alt="Application Screenshot" width="220" /><br/>
-  <img src="<img width="1488" height="857" alt="Screenshot 2025-10-08 231854" src="https://github.com/user-attachments/assets/977d5491-2242-4ed6-80eb-e14d62accb4e" />
-" alt="Application Screenshot" width="600" />
+  <img <img width="1488" height="857" alt="sign up page ss" src="https://github.com/user-attachments/assets/1f6ce03b-795b-412c-94fe-097f7df12b47" 
+ /><br/>
+
+
 </p>
 
 ---
