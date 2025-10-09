@@ -67,7 +67,7 @@ Advanced search and analytics dashboards.
 ---
 
 ## 📹 Demonstration Video
-▶️ [YouTube / Google Drive Link](#)
+https://drive.google.com/file/d/18Y_J8W2WWaQQ9n1LtA5aIKQm35yBALpi/view?usp=drivesdk
 
 ---
 
